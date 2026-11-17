@@ -13,6 +13,7 @@
 <p align="center">
   <a href="https://jawahar-portfolio-theta.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Live-brightgreen?style=flat-square&logo=vercel" /></a>
   <a href="https://flowmarics.streamlit.app"><img src="https://img.shields.io/badge/FlowMatrix-Live%20Dashboard-blue?style=flat-square&logo=streamlit" /></a>
+  <a href="https://celestial-x-nasa.streamlit.app"><img src="https://img.shields.io/badge/CELESTIAL%20X-Live%20App-orange?style=flat-square&logo=streamlit" /></a>
   <a href="https://linkedin.com/in/jawahar-r-2114a932b"><img src="https://img.shields.io/badge/LinkedIn-Jawahar%20R-0A66C2?style=flat-square&logo=linkedin" /></a>
   <a href="mailto:j26219096@gmail.com"><img src="https://img.shields.io/badge/Email-j26219096%40gmail.com-red?style=flat-square&logo=gmail" /></a>
 </p>
@@ -39,6 +40,20 @@ An end-to-end e-commerce data pipeline modeled on the public Olist dataset as a 
 
 ---
 
+## Featured Project: [CELESTIAL X](https://github.com/jawahar-data/celestial-x-nasa)
+
+Built with a team of three for the **NASA Space Apps Challenge 2026** (Virudhunagar local event), on the challenge of harmonizing historical and recent satellite-based fire hotspots. [Live app](https://celestial-x-nasa.streamlit.app)
+
+A satellite can detect the same ongoing fire on many days. Counting every detection as a new fire overstates fire activity, so CELESTIAL X treats it as an entity-resolution problem: deciding which observations belong to the same fire.
+
+- **FIRE-FUSE:** a spatiotemporal method that groups NASA FIRMS MODIS and VIIRS hotspot detections into persistent fire events, using H3 spatial indexing to find nearby candidates, Haversine distance to compare them, and day-to-day temporal matching to link them.
+- **App:** a Streamlit interface with an interactive satellite map and a fire-event view.
+- **Stack:** Python, Streamlit, SQLite, H3, PyDeck, NASA FIRMS data.
+
+Satellite detections are not confirmed ground-level fires, so the event grouping is an analytical estimate.
+
+---
+
 ## Other Projects
 
 - **[Weather ETL Dashboard](https://github.com/jawahar-data/weather-etl-dashboard)**: client-side ETL pulling live weather and AQI data for 5 global cities, with no backend. [Live](https://jawahar-data.github.io/weather-etl-dashboard/)
@@ -54,6 +69,7 @@ An end-to-end e-commerce data pipeline modeled on the public Olist dataset as a 
 | **Languages** | Python, SQL, JavaScript |
 | **Data engineering** | Apache Kafka, PySpark, Apache Airflow, dbt, Great Expectations |
 | **Cloud and infrastructure** | AWS (S3, Athena, IAM), Terraform, Docker, GitHub Actions, PostgreSQL (Neon) |
+| **Geospatial** | H3 spatial indexing, PyDeck |
 | **Serving** | FastAPI, Streamlit |
 
 ---
